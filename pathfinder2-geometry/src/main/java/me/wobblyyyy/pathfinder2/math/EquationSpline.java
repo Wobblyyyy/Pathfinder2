@@ -36,7 +36,7 @@ public class EquationSpline implements Spline {
         this.equation = equation;
         this.clipper = new MinMax(minimumX, maximumX);
         this.startPoint = interpolate(minimumX);
-        this.endPoint = interpolate(minimumX);
+        this.endPoint = interpolate(maximumX);
     }
 
     @Override
